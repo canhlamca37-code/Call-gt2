@@ -1,0 +1,6 @@
+{
+  "name": "Call GT2",
+  "description": "Công cụ kiểm thử Bluetooth HFP, định tuyến âm thanh hai chiều và cuộc gọi VoIP cho Huawei Watch GT2 (Zalo & Messenger).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

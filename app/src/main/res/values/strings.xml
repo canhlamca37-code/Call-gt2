@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Call GT2</string>
+    <string name="nav_overview">Tổng quan</string>
+    <string name="nav_call">Cuộc gọi</string>
+    <string name="nav_map">Bản đồ</string>
+    <string name="nav_diagnostics">Kiểm thử</string>
+    <string name="nav_research">HFP/GT2</string>
+    <string name="nav_setup">Cài đặt</string>
+    <string name="notif_listener_label">Call GT2 (Zalo &amp; Messenger)</string>
+    <string name="call_channel_name">Cuộc gọi kiểm thử &amp; phát hiện VoIP</string>
+    <string name="call_channel_desc">Thông báo cuộc gọi Zalo/Messenger/Telecom tới đồng hồ Bluetooth HFP</string>
+    <string name="nav_channel_name">Chỉ dẫn đường GT2</string>
+    <string name="nav_channel_desc">Đẩy từng bước rẽ đường ngắn gọn tới đồng hồ Huawei Watch GT2</string>
+    <string name="bridge_channel_name">Dịch vụ nền kết nối Watch GT2</string>
+    <string name="bridge_channel_desc">Duy trì giám sát Bluetooth HFP và tự khôi phục kết nối trên TECNO / Android</string>
+    <string name="phone_account_label">Call GT2 VoIP</string>
+    <string name="hero_cd">Đồng hồ thông minh Huawei Watch GT2 46mm kết nối Bluetooth HFP</string>
+    <string name="watch_dial_cd">Mặt đồng hồ AMOLED hiển thị giao diện cuộc gọi</string>
+    <string name="cd_back">Quay lại</string>
+    <string name="cd_refresh">Làm mới trạng thái</string>
+    <string name="cd_answer_call">Nhận cuộc gọi</string>
+    <string name="cd_reject_call">Từ chối cuộc gọi</string>
+    <string name="cd_end_call">Kết thúc cuộc gọi</string>
+    <string name="cd_mute_mic">Tắt hoặc bật micro</string>
+    <string name="cd_pick_avatar">Chọn ảnh đại diện người gọi</string>
+    <string name="cd_open_settings">Mở cài đặt hệ thống</string>
+    <string name="cd_recenter_map">Đưa bản đồ về vị trí hiện tại</string>
+    <string name="cd_search_place">Tìm địa điểm</string>
+    <string name="cd_clear_route">Xóa lộ trình</string>
+    <string name="cd_send_reply">Gửi trả lời tin nhắn</string>
+</resources>
